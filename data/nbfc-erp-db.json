@@ -1,0 +1,2169 @@
+{
+  "company": {
+    "companyName": "Nofino Thrift & Credit Co-Operative Society Ltd.",
+    "shortName": "FORTRESS NBFC",
+    "about": "RBI-registered Systemically Important Non-Deposit Accepting & Micro-Credit NBFC serving retail, gold-backed, and community group lending across Western & Northern India.",
+    "regNo": "N-13.02489",
+    "pan": "AABCF8492K",
+    "tan": "MUMF19284C",
+    "gstin": "27AABCF8492K1Z5",
+    "category": "NBFC - Investment & Credit Company (ICC)",
+    "companyClass": "Public Limited",
+    "authCapital": 250000000,
+    "paidUpCapital": 185000000,
+    "stateOfRegn": "Maharashtra",
+    "dateOfIncorporation": "2016-04-18",
+    "address": "Level 14, Trade Crest Tower, Bandra Kurla Complex, Mumbai - 400051",
+    "email": "compliance@fortressfinance.in",
+    "phoneNo": "+91 22 6842 9100",
+    "landLine": "022-2654-8821",
+    "companyLogo": "/src/assets/images/nbfc_corporate_emblem_1796121738232.jpg",
+    "signatory": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%2250%22%20viewBox%3D%220%200%20150%2050%22%3E%3Crect%20width%3D%22150%22%20height%3D%2250%22%20fill%3D%22%23ffffff%22%2F%3E%3Cpath%20d%3D%22M14%2034%20C24%2012%2C%2034%2038%2C%2046%2022%20C54%2012%2C%2062%2036%2C%2074%2025%20C84%2016%2C%2094%2032%2C%20118%2023%20C126%2020%2C%20134%2025%2C%20140%2022%22%20fill%3D%22none%22%20stroke%3D%22%230f172a%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2245%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%23475569%22%3EAuthorized%20Signatory%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "loginLogo": "/src/assets/images/nbfc_corporate_emblem_1796121738232.jpg"
+  },
+  "branches": [
+    {
+      "id": "br-1",
+      "branchCode": "MUM-001",
+      "branchName": "Mumbai Corporate HQ",
+      "openingDate": "2016-04-18",
+      "branchAddress": "Bandra Kurla Complex, Mumbai",
+      "managerName": "Rajesh Kulkarni",
+      "prefix": "MUM",
+      "mobileNumber": "9820114501",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "status": "Active"
+    },
+    {
+      "id": "br-2",
+      "branchCode": "PUN-002",
+      "branchName": "Pune Deccan Branch",
+      "openingDate": "2018-07-10",
+      "branchAddress": "FC Road, Shivajinagar, Pune",
+      "managerName": "Sneha Deshmukh",
+      "prefix": "PUN",
+      "mobileNumber": "9823056712",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "status": "Active"
+    },
+    {
+      "id": "br-3",
+      "branchCode": "AMD-003",
+      "branchName": "Ahmedabad CG Road",
+      "openingDate": "2020-01-15",
+      "branchAddress": "Navrangpura, Ahmedabad",
+      "managerName": "Kiran Patel",
+      "prefix": "AMD",
+      "mobileNumber": "9825098341",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "status": "Active"
+    },
+    {
+      "id": "br-4",
+      "branchCode": "JAI-004",
+      "branchName": "Jaipur MI Road",
+      "openingDate": "2022-03-22",
+      "branchAddress": "Panch Batti, MI Road, Jaipur",
+      "managerName": "Vikram Rathore",
+      "prefix": "JAI",
+      "mobileNumber": "9829044120",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "status": "Active"
+    }
+  ],
+  "financeYears": [
+    {
+      "id": "fy-1",
+      "financialYear": "2024-2025",
+      "startDate": "2024-04-01",
+      "endDate": "2025-03-31",
+      "status": "Closed"
+    },
+    {
+      "id": "fy-2",
+      "financialYear": "2025-2026",
+      "startDate": "2025-04-01",
+      "endDate": "2026-03-31",
+      "status": "Closed"
+    },
+    {
+      "id": "fy-3",
+      "financialYear": "2026-2027",
+      "startDate": "2026-04-01",
+      "endDate": "2027-03-31",
+      "status": "Active"
+    }
+  ],
+  "accessTypes": [
+    {
+      "id": "at-1",
+      "userType": "Super Admin",
+      "designation": "Managing Director / HO",
+      "backDate": true,
+      "extension": true,
+      "canUpdate": true,
+      "canDelete": true,
+      "maxRank": 10,
+      "allPlan": true,
+      "reprint": true,
+      "allBranchReport": true
+    },
+    {
+      "id": "at-2",
+      "userType": "Branch Manager",
+      "designation": "Branch Head",
+      "backDate": false,
+      "extension": true,
+      "canUpdate": true,
+      "canDelete": false,
+      "maxRank": 6,
+      "allPlan": true,
+      "reprint": true,
+      "allBranchReport": false
+    },
+    {
+      "id": "at-3",
+      "userType": "Credit Officer",
+      "designation": "Loan Appraisal Desk",
+      "backDate": false,
+      "extension": false,
+      "canUpdate": true,
+      "canDelete": false,
+      "maxRank": 4,
+      "allPlan": false,
+      "reprint": false,
+      "allBranchReport": false
+    },
+    {
+      "id": "at-4",
+      "userType": "Field Collector",
+      "designation": "Collection Executive",
+      "backDate": false,
+      "extension": false,
+      "canUpdate": false,
+      "canDelete": false,
+      "maxRank": 3,
+      "allPlan": false,
+      "reprint": false,
+      "allBranchReport": false
+    }
+  ],
+  "systemUsers": [
+    {
+      "id": "usr-1",
+      "username": "admin.rajesh",
+      "fullName": "Rajesh Kulkarni",
+      "email": "rajesh.k@fortressfinance.in",
+      "mobile": "9820114501",
+      "accessType": "Super Admin",
+      "branchName": "Mumbai Corporate HQ",
+      "status": "Active"
+    },
+    {
+      "id": "usr-2",
+      "username": "bm.sneha",
+      "fullName": "Sneha Deshmukh",
+      "email": "sneha.d@fortressfinance.in",
+      "mobile": "9823056712",
+      "accessType": "Branch Manager",
+      "branchName": "Pune Deccan Branch",
+      "status": "Active"
+    },
+    {
+      "id": "usr-3",
+      "username": "cr.kiran",
+      "fullName": "Kiran Patel",
+      "email": "kiran.p@fortressfinance.in",
+      "mobile": "9825098341",
+      "accessType": "Credit Officer",
+      "branchName": "Ahmedabad CG Road",
+      "status": "Active"
+    }
+  ],
+  "menuPermissions": [
+    {
+      "id": "mp-1",
+      "accessTypeId": "at-1",
+      "userType": "Super Admin",
+      "moduleName": "Master Modules",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canDelete": true,
+      "canPrint": true
+    },
+    {
+      "id": "mp-2",
+      "accessTypeId": "at-1",
+      "userType": "Super Admin",
+      "moduleName": "Loans & Gold Appraisal",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canDelete": true,
+      "canPrint": true
+    },
+    {
+      "id": "mp-3",
+      "accessTypeId": "at-2",
+      "userType": "Branch Manager",
+      "moduleName": "Member Onboarding & KYC",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canDelete": false,
+      "canPrint": true
+    },
+    {
+      "id": "mp-4",
+      "accessTypeId": "at-2",
+      "userType": "Branch Manager",
+      "moduleName": "Deposits & Maturity",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canDelete": false,
+      "canPrint": true
+    },
+    {
+      "id": "mp-5",
+      "accessTypeId": "at-4",
+      "userType": "Field Collector",
+      "moduleName": "Group EMI & Renewals",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": false,
+      "canDelete": false,
+      "canPrint": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-1",
+      "code": "REL-01",
+      "relationName": "Spouse",
+      "status": "Active"
+    },
+    {
+      "id": "rel-2",
+      "code": "REL-02",
+      "relationName": "Father",
+      "status": "Active"
+    },
+    {
+      "id": "rel-3",
+      "code": "REL-03",
+      "relationName": "Mother",
+      "status": "Active"
+    },
+    {
+      "id": "rel-4",
+      "code": "REL-04",
+      "relationName": "Son / Daughter",
+      "status": "Active"
+    },
+    {
+      "id": "rel-5",
+      "code": "REL-05",
+      "relationName": "Brother / Sister",
+      "status": "Active"
+    }
+  ],
+  "bankAccounts": [
+    {
+      "id": "bnk-1",
+      "bankName": "HDFC Bank Ltd.",
+      "branchName": "BKC Mumbai",
+      "accountNo": "50200048912031",
+      "ifscCode": "HDFC0000142",
+      "accountType": "Current",
+      "openingBalance": 3485000,
+      "status": "Active"
+    },
+    {
+      "id": "bnk-2",
+      "bankName": "ICICI Bank Ltd.",
+      "branchName": "Navrangpura Ahmedabad",
+      "accountNo": "002405008912",
+      "ifscCode": "ICIC0000024",
+      "accountType": "Current",
+      "openingBalance": 1915000,
+      "status": "Active"
+    },
+    {
+      "id": "bnk-3",
+      "bankName": "State Bank of India",
+      "branchName": "Deccan Pune",
+      "accountNo": "30981145602",
+      "ifscCode": "SBIN0001120",
+      "accountType": "OD/CC",
+      "openingBalance": 850000,
+      "status": "Active"
+    }
+  ],
+  "occupations": [
+    {
+      "id": "occ-1",
+      "code": "OCC-01",
+      "name": "Retail Merchant / Kirana",
+      "riskCategory": "Low",
+      "status": "Active"
+    },
+    {
+      "id": "occ-2",
+      "code": "OCC-02",
+      "name": "Salaried Private Sector",
+      "riskCategory": "Low",
+      "status": "Active"
+    },
+    {
+      "id": "occ-3",
+      "code": "OCC-03",
+      "name": "Self-Employed Artisan / Tailor",
+      "riskCategory": "Medium",
+      "status": "Active"
+    },
+    {
+      "id": "occ-4",
+      "code": "OCC-04",
+      "name": "Transport & Logistics Operator",
+      "riskCategory": "Medium",
+      "status": "Active"
+    },
+    {
+      "id": "occ-5",
+      "code": "OCC-05",
+      "name": "Agriculture & Dairy Allied",
+      "riskCategory": "Medium",
+      "status": "Active"
+    }
+  ],
+  "codeSequences": [
+    {
+      "id": "cs-1",
+      "moduleName": "Member Code",
+      "prefix": "MEM",
+      "currentNumber": 1008,
+      "paddingLength": 5,
+      "sampleCode": "MEM01008"
+    },
+    {
+      "id": "cs-2",
+      "moduleName": "Collector Code",
+      "prefix": "COL",
+      "currentNumber": 205,
+      "paddingLength": 4,
+      "sampleCode": "COL0205"
+    },
+    {
+      "id": "cs-3",
+      "moduleName": "Loan Account",
+      "prefix": "LN",
+      "currentNumber": 4012,
+      "paddingLength": 6,
+      "sampleCode": "LN004012"
+    },
+    {
+      "id": "cs-4",
+      "moduleName": "Deposit Account",
+      "prefix": "DEP",
+      "currentNumber": 3024,
+      "paddingLength": 6,
+      "sampleCode": "DEP003024"
+    },
+    {
+      "id": "cs-5",
+      "moduleName": "Savings Account",
+      "prefix": "SB",
+      "currentNumber": 5018,
+      "paddingLength": 6,
+      "sampleCode": "SB005018"
+    },
+    {
+      "id": "cs-6",
+      "moduleName": "Voucher No",
+      "prefix": "VCH",
+      "currentNumber": 8815,
+      "paddingLength": 5,
+      "sampleCode": "VCH08815"
+    }
+  ],
+  "globalConfigs": [
+    {
+      "id": "gc-1",
+      "configKey": "LATE_PENALTY_PERCENT",
+      "configValue": "2.0",
+      "category": "Loans",
+      "description": "Monthly penal interest on overdue EMI"
+    },
+    {
+      "id": "gc-2",
+      "configKey": "GRACE_PERIOD_DAYS",
+      "configValue": "5",
+      "category": "Loans",
+      "description": "Grace days after due date before penal charge"
+    },
+    {
+      "id": "gc-3",
+      "configKey": "SHARE_FACE_VALUE",
+      "configValue": "100",
+      "category": "Shares",
+      "description": "Nominal face value per equity share in INR"
+    },
+    {
+      "id": "gc-4",
+      "configKey": "TDS_THRESHOLD_INTEREST",
+      "configValue": "40000",
+      "category": "Taxation",
+      "description": "Annual deposit interest threshold for TDS deduction"
+    },
+    {
+      "id": "gc-5",
+      "configKey": "CD_ANNUAL_INTEREST_RATE",
+      "configValue": "6.5",
+      "category": "Transactions",
+      "description": "Compulsory Deposit annual interest credit rate (%)"
+    }
+  ],
+  "ranks": [
+    {
+      "id": "rk-1",
+      "rankLevel": 1,
+      "rankName": "Field Advisor",
+      "targetBusiness": 250000,
+      "promotionCriteria": "15 Active Members",
+      "directPercent": 2.5,
+      "teamPercent": 0
+    },
+    {
+      "id": "rk-2",
+      "rankLevel": 2,
+      "rankName": "Senior Advisor",
+      "targetBusiness": 750000,
+      "promotionCriteria": "3 Advisors + 7.5L Business",
+      "directPercent": 3.5,
+      "teamPercent": 1
+    },
+    {
+      "id": "rk-3",
+      "rankLevel": 3,
+      "rankName": "Development Officer",
+      "targetBusiness": 2000000,
+      "promotionCriteria": "5 Senior Advisors + 20L Business",
+      "directPercent": 4.5,
+      "teamPercent": 1.5
+    },
+    {
+      "id": "rk-4",
+      "rankLevel": 4,
+      "rankName": "Regional Director",
+      "targetBusiness": 5000000,
+      "promotionCriteria": "3 Dev Officers + 50L Business",
+      "directPercent": 5.5,
+      "teamPercent": 2
+    }
+  ],
+  "rankAccounts": [
+    {
+      "id": "ra-1",
+      "rankCode": "RK-01",
+      "rankName": "Field Advisor",
+      "accountHead": "Advisor Commission Payable",
+      "ledgerCode": "210401",
+      "status": "Active"
+    },
+    {
+      "id": "ra-2",
+      "rankCode": "RK-02",
+      "rankName": "Senior Advisor",
+      "accountHead": "Senior Override Commission",
+      "ledgerCode": "210402",
+      "status": "Active"
+    },
+    {
+      "id": "ra-3",
+      "rankCode": "RK-03",
+      "rankName": "Development Officer",
+      "accountHead": "DO Incentive Ledger",
+      "ledgerCode": "210403",
+      "status": "Active"
+    },
+    {
+      "id": "ra-4",
+      "rankCode": "RK-04",
+      "rankName": "Regional Director",
+      "accountHead": "Regional Royalty Expense",
+      "ledgerCode": "420104",
+      "status": "Active"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "cm-1",
+      "planType": "FD",
+      "rankName": "Field Advisor",
+      "termMonths": 12,
+      "commissionPercent": 1.5,
+      "renewalPercent": 0.5
+    },
+    {
+      "id": "cm-2",
+      "planType": "RD",
+      "rankName": "Field Advisor",
+      "termMonths": 24,
+      "commissionPercent": 3,
+      "renewalPercent": 1.25
+    },
+    {
+      "id": "cm-3",
+      "planType": "RD",
+      "rankName": "Senior Advisor",
+      "termMonths": 36,
+      "commissionPercent": 4.2,
+      "renewalPercent": 1.75
+    },
+    {
+      "id": "cm-4",
+      "planType": "Loan",
+      "rankName": "Development Officer",
+      "termMonths": 12,
+      "commissionPercent": 1.25,
+      "renewalPercent": 0.25
+    }
+  ],
+  "depSchemes": [
+    {
+      "id": "ds-1",
+      "schemeCode": "FD-12",
+      "schemeName": "Fortress Suraksha FD 12M",
+      "type": "FD",
+      "minAmount": 10000,
+      "tenureMonths": 12,
+      "roiPercent": 8.5,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 3,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "ds-2",
+      "schemeCode": "RD-24",
+      "schemeName": "Sanchay Recurring Deposit 24M",
+      "type": "RD",
+      "minAmount": 1000,
+      "tenureMonths": 24,
+      "roiPercent": 9,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 6,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "ds-3",
+      "schemeCode": "DD-12",
+      "schemeName": "Daily Micro Pigmy Deposit",
+      "type": "DD",
+      "minAmount": 100,
+      "tenureMonths": 12,
+      "roiPercent": 7.25,
+      "seniorBonusPercent": 0.25,
+      "lockInMonths": 3,
+      "status": "Active",
+      "frequency": "Daily"
+    },
+    {
+      "id": "ds-4",
+      "schemeCode": "MIS-36",
+      "schemeName": "Monthly Income Scheme 36M",
+      "type": "MIS",
+      "minAmount": 50000,
+      "tenureMonths": 36,
+      "roiPercent": 9.25,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 12,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "ds-5",
+      "schemeCode": "FD-MP24",
+      "schemeName": "Fortress Monthly Income FD 24M",
+      "type": "FD",
+      "frequency": "Monthly",
+      "payoutMode": "Monthly Payout",
+      "minAmount": 25000,
+      "maxAmount": 5000000,
+      "tenureMonths": 24,
+      "roiPercent": 9,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 6,
+      "graceDays": 0,
+      "lateFeePercent": 0,
+      "status": "Active"
+    },
+    {
+      "id": "ds-6",
+      "schemeCode": "RD-W12",
+      "schemeName": "Sanchay Weekly RD 12M",
+      "type": "RD",
+      "frequency": "Weekly",
+      "minAmount": 250,
+      "maxAmount": 25000,
+      "tenureMonths": 12,
+      "roiPercent": 8.75,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 3,
+      "graceDays": 3,
+      "lateFeePercent": 1,
+      "status": "Active"
+    },
+    {
+      "id": "ds-7",
+      "schemeCode": "DRD-W12",
+      "schemeName": "Weekly Bazaar DRD 12M",
+      "type": "DRD",
+      "frequency": "Weekly",
+      "minAmount": 500,
+      "maxAmount": 25000,
+      "tenureMonths": 12,
+      "roiPercent": 8,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 3,
+      "graceDays": 3,
+      "lateFeePercent": 1,
+      "status": "Active"
+    },
+    {
+      "id": "ds-8",
+      "schemeCode": "DRD-M24",
+      "schemeName": "Monthly Flexi DRD 24M",
+      "type": "DRD",
+      "frequency": "Monthly",
+      "minAmount": 1000,
+      "maxAmount": 50000,
+      "tenureMonths": 24,
+      "roiPercent": 8.5,
+      "seniorBonusPercent": 0.5,
+      "lockInMonths": 6,
+      "graceDays": 5,
+      "lateFeePercent": 1,
+      "status": "Active"
+    },
+    {
+      "id": "ds-9",
+      "schemeCode": "DRD-D12",
+      "schemeName": "Daily Micro DRD 12M",
+      "type": "DRD",
+      "frequency": "Daily",
+      "minAmount": 100,
+      "maxAmount": 10000,
+      "tenureMonths": 12,
+      "roiPercent": 7.5,
+      "seniorBonusPercent": 0.25,
+      "lockInMonths": 3,
+      "graceDays": 2,
+      "lateFeePercent": 0.5,
+      "status": "Active"
+    }
+  ],
+  "savingPlans": [
+    {
+      "id": "sp-1",
+      "planCode": "SB-GEN",
+      "planName": "Regular Member Savings",
+      "minBalance": 500,
+      "interestRatePercent": 4.5,
+      "dailyWithdrawalLimit": 25000,
+      "smsCharge": 15,
+      "status": "Active"
+    },
+    {
+      "id": "sp-2",
+      "planCode": "SB-PRV",
+      "planName": "Privilege Institutional Savings",
+      "minBalance": 5000,
+      "interestRatePercent": 5.75,
+      "dailyWithdrawalLimit": 100000,
+      "smsCharge": 0,
+      "status": "Active"
+    }
+  ],
+  "members": [
+    {
+      "id": "mem-1",
+      "memberCode": "MEM01001",
+      "fullName": "Aarav Mehta",
+      "guardianName": "Suresh Mehta",
+      "dob": "1988-05-14",
+      "gender": "Male",
+      "mobile": "9819223410",
+      "email": "aarav.mehta@example.in",
+      "address": "402, Shanti Niketan, Dadar West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "branchId": "br-1",
+      "branchName": "Mumbai Corporate HQ",
+      "collectorId": "col-1",
+      "collectorName": "Meera Joshi",
+      "occupation": "Retail Merchant / Kirana",
+      "nomineeName": "Kavita Mehta",
+      "nomineeRelation": "Spouse",
+      "joiningDate": "2024-06-12",
+      "kycStatus": "Approved",
+      "aadhaarNo": "XXXX-XXXX-4821",
+      "panNo": "ABCPM4821K",
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "cibilScore": 745,
+      "cibilCheckedAt": "2026-12-02",
+      "cibilRemarks": "Standard Tier — Approved subject to income/gold collateral check",
+      "cdBalance": 14500,
+      "shareCount": 25,
+      "status": "Active"
+    },
+    {
+      "id": "mem-2",
+      "memberCode": "MEM01002",
+      "fullName": "Priya Kulkarni",
+      "guardianName": "Anil Kulkarni",
+      "dob": "1991-09-22",
+      "gender": "Female",
+      "mobile": "9822450911",
+      "email": "priya.k@example.in",
+      "address": "18, Prabhat Road, Deccan Gymkhana",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "branchId": "br-2",
+      "branchName": "Pune Deccan Branch",
+      "collectorId": "col-2",
+      "collectorName": "Rohan Pawar",
+      "occupation": "Self-Employed Artisan / Tailor",
+      "nomineeName": "Anil Kulkarni",
+      "nomineeRelation": "Father",
+      "joiningDate": "2024-11-04",
+      "kycStatus": "Approved",
+      "aadhaarNo": "XXXX-XXXX-9104",
+      "panNo": "BCTPK9104L",
+      "photoUrl": "/src/assets/images/avatar_field_collector_1796121739023.jpg",
+      "cibilScore": 742,
+      "cibilCheckedAt": "2026-11-02",
+      "cibilRemarks": "Good repayment history on micro-enterprise credit",
+      "cdBalance": 9800,
+      "shareCount": 15,
+      "status": "Active"
+    },
+    {
+      "id": "mem-3",
+      "memberCode": "MEM01003",
+      "fullName": "Harshad Parmar",
+      "guardianName": "Mahesh Parmar",
+      "dob": "1984-02-08",
+      "gender": "Male",
+      "mobile": "9879112034",
+      "email": "harshad.parmar@example.in",
+      "address": "B-12, Samarth Enclave, Navrangpura",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "branchId": "br-3",
+      "branchName": "Ahmedabad CG Road",
+      "collectorId": "col-3",
+      "collectorName": "Nikhil Shah",
+      "occupation": "Transport & Logistics Operator",
+      "nomineeName": "Nisha Parmar",
+      "nomineeRelation": "Spouse",
+      "joiningDate": "2025-02-19",
+      "kycStatus": "Uploaded",
+      "aadhaarNo": "XXXX-XXXX-3318",
+      "panNo": "ADEPP3318R",
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "cibilScore": 685,
+      "cibilCheckedAt": "2026-09-20",
+      "cibilRemarks": "1 past 30-DPD settled; moderate utilization",
+      "cdBalance": 12000,
+      "shareCount": 20,
+      "status": "Active"
+    },
+    {
+      "id": "mem-4",
+      "memberCode": "MEM01004",
+      "fullName": "Sunita Rathore",
+      "guardianName": "Mahendra Rathore",
+      "dob": "1993-12-01",
+      "gender": "Female",
+      "mobile": "9829087651",
+      "email": "sunita.r@example.in",
+      "address": "72, Bapu Nagar, Tonk Road",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "branchId": "br-4",
+      "branchName": "Jaipur MI Road",
+      "collectorId": "col-4",
+      "collectorName": "Deepak Sharma",
+      "occupation": "Salaried Private Sector",
+      "nomineeName": "Mahendra Rathore",
+      "nomineeRelation": "Father",
+      "joiningDate": "2025-08-11",
+      "kycStatus": "Approved",
+      "aadhaarNo": "XXXX-XXXX-7742",
+      "panNo": "CKSPR7742D",
+      "photoUrl": "/src/assets/images/avatar_field_collector_1796121739023.jpg",
+      "cibilScore": 791,
+      "cibilCheckedAt": "2026-11-18",
+      "cibilRemarks": "Excellent score — Eligible for lowest tier ROI",
+      "cdBalance": 7500,
+      "shareCount": 10,
+      "status": "Active"
+    },
+    {
+      "id": "mem-5",
+      "memberCode": "MEM01005",
+      "fullName": "Dinesh Solanki",
+      "guardianName": "Kantilal Solanki",
+      "dob": "1979-07-19",
+      "gender": "Male",
+      "mobile": "9724098123",
+      "email": "dinesh.s@example.in",
+      "address": "19, Maninagar East",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "branchId": "br-3",
+      "branchName": "Ahmedabad CG Road",
+      "collectorId": "col-3",
+      "collectorName": "Nikhil Shah",
+      "occupation": "Retail Merchant / Kirana",
+      "nomineeName": "Geeta Solanki",
+      "nomineeRelation": "Spouse",
+      "joiningDate": "2025-10-05",
+      "kycStatus": "Pending",
+      "aadhaarNo": "XXXX-XXXX-6620",
+      "panNo": "BHJPS6620M",
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "cibilScore": null,
+      "cibilCheckedAt": null,
+      "cibilRemarks": null,
+      "cdBalance": 4200,
+      "shareCount": 10,
+      "status": "Blocked",
+      "blockReason": "KYC Re-verification pending"
+    }
+  ],
+  "memberLedgers": [
+    {
+      "id": "ml-1",
+      "date": "2026-11-10",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "branchName": "Mumbai Corporate HQ",
+      "entryType": "Loan EMI",
+      "particulars": "EMI #8 for LN004001",
+      "debit": 0,
+      "credit": 14250,
+      "balance": 14500,
+      "voucherNo": "VCH08801"
+    },
+    {
+      "id": "ml-2",
+      "date": "2026-11-18",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "branchName": "Pune Deccan Branch",
+      "entryType": "CD Interest",
+      "particulars": "Quarterly CD Interest @ 6.5%",
+      "debit": 0,
+      "credit": 480,
+      "balance": 9800,
+      "voucherNo": "VCH08804"
+    },
+    {
+      "id": "ml-3",
+      "date": "2026-11-25",
+      "memberId": "mem-3",
+      "memberCode": "MEM01003",
+      "memberName": "Harshad Parmar",
+      "branchName": "Ahmedabad CG Road",
+      "entryType": "Free Entry",
+      "particulars": "Processing & Documentation Fee",
+      "debit": 1500,
+      "credit": 0,
+      "balance": 12000,
+      "voucherNo": "VCH08809"
+    }
+  ],
+  "cdTransactions": [
+    {
+      "id": "cd-1",
+      "date": "2026-10-01",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "type": "Deposit",
+      "amount": 2500,
+      "ratePercent": 6.5,
+      "balanceAfter": 14020,
+      "remarks": "Compulsory deposit contribution"
+    },
+    {
+      "id": "cd-2",
+      "date": "2026-11-18",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "type": "Interest Credit",
+      "amount": 480,
+      "ratePercent": 6.5,
+      "balanceAfter": 14500,
+      "remarks": "FY 2026-27 Q2 CD Interest Batch"
+    },
+    {
+      "id": "cd-3",
+      "date": "2026-11-22",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "type": "Interest Credit",
+      "amount": 310,
+      "ratePercent": 6.5,
+      "balanceAfter": 9800,
+      "remarks": "FY 2026-27 Q2 CD Interest Batch"
+    }
+  ],
+  "collectors": [
+    {
+      "id": "col-1",
+      "collectorCode": "COL0201",
+      "fullName": "Meera Joshi",
+      "mobile": "9820445100",
+      "email": "meera.joshi@fortressfinance.in",
+      "branchId": "br-1",
+      "branchName": "Mumbai Corporate HQ",
+      "rankLevel": 3,
+      "rankName": "Development Officer",
+      "sponsorId": null,
+      "sponsorName": "HO Direct",
+      "joiningDate": "2021-05-10",
+      "totalBusiness": 3450000,
+      "selfCollection": 128000,
+      "photoUrl": "/src/assets/images/avatar_field_collector_1796121739023.jpg",
+      "status": "Active"
+    },
+    {
+      "id": "col-2",
+      "collectorCode": "COL0202",
+      "fullName": "Rohan Pawar",
+      "mobile": "9823119822",
+      "email": "rohan.pawar@fortressfinance.in",
+      "branchId": "br-2",
+      "branchName": "Pune Deccan Branch",
+      "rankLevel": 2,
+      "rankName": "Senior Advisor",
+      "sponsorId": "col-1",
+      "sponsorName": "Meera Joshi",
+      "joiningDate": "2022-09-14",
+      "totalBusiness": 1620000,
+      "selfCollection": 94500,
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "status": "Active"
+    },
+    {
+      "id": "col-3",
+      "collectorCode": "COL0203",
+      "fullName": "Nikhil Shah",
+      "mobile": "9825109234",
+      "email": "nikhil.shah@fortressfinance.in",
+      "branchId": "br-3",
+      "branchName": "Ahmedabad CG Road",
+      "rankLevel": 2,
+      "rankName": "Senior Advisor",
+      "sponsorId": "col-1",
+      "sponsorName": "Meera Joshi",
+      "joiningDate": "2023-03-01",
+      "totalBusiness": 1180000,
+      "selfCollection": 76200,
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "status": "Active"
+    },
+    {
+      "id": "col-4",
+      "collectorCode": "COL0204",
+      "fullName": "Deepak Sharma",
+      "mobile": "9829556701",
+      "email": "deepak.sharma@fortressfinance.in",
+      "branchId": "br-4",
+      "branchName": "Jaipur MI Road",
+      "rankLevel": 1,
+      "rankName": "Field Advisor",
+      "sponsorId": "col-2",
+      "sponsorName": "Rohan Pawar",
+      "joiningDate": "2024-08-19",
+      "totalBusiness": 485000,
+      "selfCollection": 41000,
+      "photoUrl": "/src/assets/images/avatar_admin_executive_1796121738581.jpg",
+      "status": "Active"
+    }
+  ],
+  "loans": [
+    {
+      "id": "ln-1",
+      "loanNo": "LN004001",
+      "loanCategory": "Personal Loan",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "branchId": "br-1",
+      "branchName": "Mumbai Corporate HQ",
+      "collectorId": "col-1",
+      "collectorName": "Meera Joshi",
+      "schemeName": "MSME Business Express 24M",
+      "applyDate": "2026-03-10",
+      "disburseDate": "2026-03-15",
+      "principalAmount": 250000,
+      "interestRate": 14.5,
+      "rateType": "Reducing",
+      "tenureMonths": 24,
+      "emiAmount": 12062,
+      "paidEmis": 8,
+      "totalPayable": 289488,
+      "outstandingAmount": 192992,
+      "nextDueDate": "2026-12-15",
+      "overdueDays": 0,
+      "status": "Active"
+    },
+    {
+      "id": "ln-2",
+      "loanNo": "LN004002",
+      "loanCategory": "Gold Loan",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "branchId": "br-2",
+      "branchName": "Pune Deccan Branch",
+      "collectorId": "col-2",
+      "collectorName": "Rohan Pawar",
+      "schemeName": "Instant Gold Sovereign 12M",
+      "applyDate": "2026-06-02",
+      "disburseDate": "2026-06-03",
+      "principalAmount": 180000,
+      "interestRate": 11.5,
+      "rateType": "Flat",
+      "tenureMonths": 12,
+      "emiAmount": 16725,
+      "paidEmis": 5,
+      "totalPayable": 200700,
+      "outstandingAmount": 117075,
+      "nextDueDate": "2026-12-03",
+      "overdueDays": 0,
+      "status": "Active",
+      "itemGroup": "Gold Bangles & Necklace",
+      "purity": "22K (91.6%)",
+      "grossWeightGrams": 38.5,
+      "netWeightGrams": 36,
+      "goldValuation": 252000,
+      "lockerNo": "LCK-PUN-04",
+      "valuerName": "Suresh Sonawane"
+    },
+    {
+      "id": "ln-3",
+      "loanNo": "LN004003",
+      "loanCategory": "Group Loan",
+      "memberId": "mem-3",
+      "memberCode": "MEM01003",
+      "memberName": "Harshad Parmar",
+      "branchId": "br-3",
+      "branchName": "Ahmedabad CG Road",
+      "collectorId": "col-3",
+      "collectorName": "Nikhil Shah",
+      "schemeName": "JLG Mahila & Micro Enterprise",
+      "applyDate": "2026-04-20",
+      "disburseDate": "2026-04-25",
+      "principalAmount": 80000,
+      "interestRate": 16,
+      "rateType": "Flat",
+      "tenureMonths": 12,
+      "emiAmount": 7733,
+      "paidEmis": 6,
+      "totalPayable": 92800,
+      "outstandingAmount": 46402,
+      "nextDueDate": "2026-11-25",
+      "overdueDays": 6,
+      "status": "Active",
+      "centerName": "Navrangpura Center A",
+      "groupName": "Sankalp JLG-01"
+    },
+    {
+      "id": "ln-4",
+      "loanNo": "LN004004",
+      "loanCategory": "Personal Loan",
+      "memberId": "mem-4",
+      "memberCode": "MEM01004",
+      "memberName": "Sunita Rathore",
+      "branchId": "br-4",
+      "branchName": "Jaipur MI Road",
+      "collectorId": "col-4",
+      "collectorName": "Deepak Sharma",
+      "schemeName": "Salaried Prime Personal 18M",
+      "applyDate": "2026-11-28",
+      "disburseDate": null,
+      "principalAmount": 150000,
+      "interestRate": 13.5,
+      "rateType": "Reducing",
+      "tenureMonths": 18,
+      "emiAmount": 9251,
+      "paidEmis": 0,
+      "totalPayable": 166518,
+      "outstandingAmount": 166518,
+      "nextDueDate": "2027-01-05",
+      "overdueDays": 0,
+      "status": "Pending"
+    },
+    {
+      "id": "ln-5",
+      "loanNo": "LN004005",
+      "loanCategory": "Gold Loan",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "branchId": "br-1",
+      "branchName": "Mumbai Corporate HQ",
+      "collectorId": "col-1",
+      "collectorName": "Meera Joshi",
+      "schemeName": "Instant Gold Sovereign 12M",
+      "applyDate": "2025-10-12",
+      "disburseDate": "2025-10-12",
+      "principalAmount": 120000,
+      "interestRate": 11.5,
+      "rateType": "Flat",
+      "tenureMonths": 12,
+      "emiAmount": 11150,
+      "paidEmis": 12,
+      "totalPayable": 133800,
+      "outstandingAmount": 0,
+      "nextDueDate": "2026-10-12",
+      "overdueDays": 0,
+      "status": "Closed",
+      "itemGroup": "Gold Chain & Ring",
+      "purity": "24K (99.9%)",
+      "grossWeightGrams": 22,
+      "netWeightGrams": 21.5,
+      "goldValuation": 165000,
+      "lockerNo": "LCK-MUM-01",
+      "valuerName": "Anant Zaveri"
+    }
+  ],
+  "loanConfigs": [
+    {
+      "id": "lc-1",
+      "loanType": "Personal Loan",
+      "processingFeePercent": 1.5,
+      "insurancePercent": 0.75,
+      "penalInterestPercent": 2,
+      "foreclosureChargePercent": 3,
+      "graceDays": 5
+    },
+    {
+      "id": "lc-2",
+      "loanType": "Gold Loan",
+      "processingFeePercent": 0.5,
+      "insurancePercent": 0.25,
+      "penalInterestPercent": 1.5,
+      "foreclosureChargePercent": 0,
+      "graceDays": 7
+    },
+    {
+      "id": "lc-3",
+      "loanType": "Group Loan",
+      "processingFeePercent": 1,
+      "insurancePercent": 1,
+      "penalInterestPercent": 1.5,
+      "foreclosureChargePercent": 0,
+      "graceDays": 3
+    }
+  ],
+  "loanSchemes": [
+    {
+      "id": "ls-1",
+      "schemeCode": "PL-MSME",
+      "schemeName": "MSME Business Express 24M",
+      "category": "Personal Loan",
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "roiPercent": 14.5,
+      "rateType": "Reducing",
+      "maxTenureMonths": 36,
+      "frequency": "Monthly",
+      "status": "Active"
+    },
+    {
+      "id": "ls-2",
+      "schemeCode": "PL-SAL",
+      "schemeName": "Salaried Prime Personal 18M",
+      "category": "Personal Loan",
+      "minAmount": 25000,
+      "maxAmount": 500000,
+      "roiPercent": 13.5,
+      "rateType": "Reducing",
+      "maxTenureMonths": 24,
+      "frequency": "Monthly",
+      "status": "Active"
+    },
+    {
+      "id": "ls-3",
+      "schemeCode": "GL-SOV",
+      "schemeName": "Instant Gold Sovereign 12M",
+      "category": "Gold Loan",
+      "minAmount": 15000,
+      "maxAmount": 2500000,
+      "roiPercent": 11.5,
+      "rateType": "Flat",
+      "maxTenureMonths": 12,
+      "frequency": "Monthly",
+      "status": "Active"
+    },
+    {
+      "id": "ls-4",
+      "schemeCode": "GL-JLG",
+      "schemeName": "JLG Mahila & Micro Enterprise",
+      "category": "Group Loan",
+      "minAmount": 20000,
+      "maxAmount": 100000,
+      "roiPercent": 16,
+      "rateType": "Flat",
+      "maxTenureMonths": 18,
+      "frequency": "Monthly",
+      "status": "Active"
+    }
+  ],
+  "zones": [
+    {
+      "id": "zn-1",
+      "zoneCode": "ZN-MUM-W",
+      "zoneName": "Mumbai Western Suburbs",
+      "branchName": "Mumbai Corporate HQ",
+      "areaCoverage": "Dadar to Borivali",
+      "householdsSurveyed": 1420,
+      "riskRating": "Low"
+    },
+    {
+      "id": "zn-2",
+      "zoneCode": "ZN-PUN-C",
+      "zoneName": "Pune Central & Kothrud",
+      "branchName": "Pune Deccan Branch",
+      "areaCoverage": "Deccan, Kothrud, Karve Nagar",
+      "householdsSurveyed": 980,
+      "riskRating": "Low"
+    },
+    {
+      "id": "zn-3",
+      "zoneCode": "ZN-AMD-W",
+      "zoneName": "Ahmedabad West Zone",
+      "branchName": "Ahmedabad CG Road",
+      "areaCoverage": "Navrangpura, Satellite, Bopal",
+      "householdsSurveyed": 1150,
+      "riskRating": "Moderate"
+    }
+  ],
+  "centers": [
+    {
+      "id": "cnt-1",
+      "centerCode": "CTR-01",
+      "centerName": "Dadar Market Center",
+      "zoneName": "Mumbai Western Suburbs",
+      "branchName": "Mumbai Corporate HQ",
+      "meetingDay": "Wednesday",
+      "meetingTime": "10:30 AM",
+      "leaderName": "Kavita Sawant"
+    },
+    {
+      "id": "cnt-2",
+      "centerCode": "CTR-02",
+      "centerName": "Navrangpura Center A",
+      "zoneName": "Ahmedabad West Zone",
+      "branchName": "Ahmedabad CG Road",
+      "meetingDay": "Friday",
+      "meetingTime": "11:00 AM",
+      "leaderName": "Nisha Parmar"
+    }
+  ],
+  "groups": [
+    {
+      "id": "grp-1",
+      "groupCode": "JLG-01",
+      "groupName": "Sankalp JLG-01",
+      "centerName": "Navrangpura Center A",
+      "maxMembers": 10,
+      "activeMembers": 6,
+      "formationDate": "2025-04-10"
+    },
+    {
+      "id": "grp-2",
+      "groupCode": "JLG-02",
+      "groupName": "Pragati JLG-02",
+      "centerName": "Dadar Market Center",
+      "maxMembers": 10,
+      "activeMembers": 8,
+      "formationDate": "2025-06-15"
+    }
+  ],
+  "itemGroups": [
+    {
+      "id": "ig-1",
+      "code": "ORN-BNG",
+      "name": "Gold Bangles & Necklace",
+      "metalType": "Gold",
+      "status": "Active"
+    },
+    {
+      "id": "ig-2",
+      "code": "ORN-CHN",
+      "name": "Gold Chain & Ring",
+      "metalType": "Gold",
+      "status": "Active"
+    },
+    {
+      "id": "ig-3",
+      "code": "ORN-COIN",
+      "name": "Hallmarked Gold Coin / Bar",
+      "metalType": "Gold",
+      "status": "Active"
+    }
+  ],
+  "purities": [
+    {
+      "id": "pur-1",
+      "code": "24K",
+      "purityName": "24K (99.9%)",
+      "finenessPercent": 99.9,
+      "maxLtvPercent": 75
+    },
+    {
+      "id": "pur-2",
+      "code": "22K",
+      "purityName": "22K (91.6%)",
+      "finenessPercent": 91.6,
+      "maxLtvPercent": 75
+    },
+    {
+      "id": "pur-3",
+      "code": "18K",
+      "purityName": "18K (75.0%)",
+      "finenessPercent": 75,
+      "maxLtvPercent": 65
+    }
+  ],
+  "goldRates": [
+    {
+      "id": "gr-1",
+      "effectiveDate": "2026-12-01",
+      "purityName": "24K (99.9%)",
+      "ratePerGram": 7850,
+      "updatedBy": "HO Treasury"
+    },
+    {
+      "id": "gr-2",
+      "effectiveDate": "2026-12-01",
+      "purityName": "22K (91.6%)",
+      "ratePerGram": 7195,
+      "updatedBy": "HO Treasury"
+    },
+    {
+      "id": "gr-3",
+      "effectiveDate": "2026-12-01",
+      "purityName": "18K (75.0%)",
+      "ratePerGram": 5890,
+      "updatedBy": "HO Treasury"
+    }
+  ],
+  "lockers": [
+    {
+      "id": "lck-1",
+      "lockerNo": "LCK-MUM-01",
+      "branchName": "Mumbai Corporate HQ",
+      "capacityPackets": 40,
+      "occupiedPackets": 18,
+      "status": "Available"
+    },
+    {
+      "id": "lck-2",
+      "lockerNo": "LCK-PUN-04",
+      "branchName": "Pune Deccan Branch",
+      "capacityPackets": 30,
+      "occupiedPackets": 14,
+      "status": "Available"
+    },
+    {
+      "id": "lck-3",
+      "lockerNo": "LCK-AMD-02",
+      "branchName": "Ahmedabad CG Road",
+      "capacityPackets": 25,
+      "occupiedPackets": 25,
+      "status": "Full"
+    }
+  ],
+  "valuers": [
+    {
+      "id": "val-1",
+      "valuerCode": "VAL-01",
+      "name": "Anant Zaveri",
+      "licenseNo": "IBBI/GLD/2021/104",
+      "mobile": "9820771122",
+      "branchName": "Mumbai Corporate HQ",
+      "status": "Active"
+    },
+    {
+      "id": "val-2",
+      "valuerCode": "VAL-02",
+      "name": "Suresh Sonawane",
+      "licenseNo": "IBBI/GLD/2022/289",
+      "mobile": "9823440099",
+      "branchName": "Pune Deccan Branch",
+      "status": "Active"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-1",
+      "code": "VEH-2W",
+      "make": "Honda",
+      "model": "Activa 6G / Shine",
+      "category": "Two Wheeler",
+      "maxLtvPercent": 80
+    },
+    {
+      "id": "veh-2",
+      "code": "VEH-LCV",
+      "make": "Tata Motors",
+      "model": "Ace Gold LCV",
+      "category": "Commercial",
+      "maxLtvPercent": 75
+    }
+  ],
+  "dealers": [
+    {
+      "id": "dlr-1",
+      "dealerCode": "DLR-01",
+      "dealerName": "Shree Ganesh Auto Wheels",
+      "gstin": "27AABCS1122D1Z1",
+      "mobile": "9820998877",
+      "city": "Mumbai",
+      "commissionPercent": 1.25
+    },
+    {
+      "id": "dlr-2",
+      "dealerCode": "DLR-02",
+      "dealerName": "Deccan Commercial Motors",
+      "gstin": "27AABCD8899F1Z8",
+      "mobile": "9823665544",
+      "city": "Pune",
+      "commissionPercent": 1.5
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep-1",
+      "accountNo": "DEP003001",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "branchName": "Mumbai Corporate HQ",
+      "collectorName": "Meera Joshi",
+      "schemeName": "Fortress Suraksha FD 12M",
+      "depositType": "FD",
+      "openDate": "2025-12-10",
+      "maturityDate": "2026-12-10",
+      "installmentAmount": 200000,
+      "totalDeposited": 200000,
+      "roiPercent": 8.5,
+      "tenureMonths": 12,
+      "maturityAmount": 217000,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "dep-2",
+      "accountNo": "DEP003002",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "branchName": "Pune Deccan Branch",
+      "collectorName": "Rohan Pawar",
+      "schemeName": "Sanchay Recurring Deposit 24M",
+      "depositType": "RD",
+      "openDate": "2025-01-15",
+      "maturityDate": "2027-01-15",
+      "installmentAmount": 5000,
+      "totalDeposited": 110000,
+      "roiPercent": 9,
+      "tenureMonths": 24,
+      "maturityAmount": 131400,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "dep-3",
+      "accountNo": "DEP003003",
+      "memberId": "mem-4",
+      "memberCode": "MEM01004",
+      "memberName": "Sunita Rathore",
+      "branchName": "Jaipur MI Road",
+      "collectorName": "Deepak Sharma",
+      "schemeName": "Monthly Income Scheme 36M",
+      "depositType": "MIS",
+      "openDate": "2025-05-01",
+      "maturityDate": "2028-05-01",
+      "installmentAmount": 150000,
+      "totalDeposited": 150000,
+      "roiPercent": 9.25,
+      "tenureMonths": 36,
+      "maturityAmount": 191625,
+      "status": "Active",
+      "frequency": "Monthly"
+    },
+    {
+      "id": "dep-4",
+      "accountNo": "DEP003004",
+      "memberId": "mem-3",
+      "memberCode": "MEM01003",
+      "memberName": "Harshad Parmar",
+      "branchName": "Ahmedabad CG Road",
+      "collectorName": "Nikhil Shah",
+      "schemeName": "Daily Micro DRD 12M",
+      "depositType": "DRD",
+      "frequency": "Daily",
+      "openDate": "2026-01-05",
+      "maturityDate": "2027-01-05",
+      "installmentAmount": 250,
+      "totalInstallments": 360,
+      "totalDeposited": 45000,
+      "roiPercent": 7.5,
+      "tenureMonths": 12,
+      "maturityAmount": 93334,
+      "status": "Active"
+    },
+    {
+      "id": "dep-5",
+      "accountNo": "DEP003005",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "branchName": "Pune Deccan Branch",
+      "collectorName": "Rohan Pawar",
+      "schemeName": "Sanchay Weekly RD 12M",
+      "depositType": "RD",
+      "frequency": "Weekly",
+      "openDate": "2026-03-01",
+      "maturityDate": "2027-03-01",
+      "installmentAmount": 1000,
+      "totalInstallments": 52,
+      "totalDeposited": 38000,
+      "roiPercent": 8.75,
+      "tenureMonths": 12,
+      "maturityAmount": 54319,
+      "status": "Active"
+    }
+  ],
+  "preMaturitySettings": [
+    {
+      "id": "pm-1",
+      "depositType": "FD",
+      "minLockInMonths": 3,
+      "penaltyPercent": 1,
+      "revisedRoiPercent": 6.5,
+      "autoDeductCharges": 250
+    },
+    {
+      "id": "pm-2",
+      "depositType": "RD",
+      "minLockInMonths": 6,
+      "penaltyPercent": 1.5,
+      "revisedRoiPercent": 6,
+      "autoDeductCharges": 150
+    },
+    {
+      "id": "pm-3",
+      "depositType": "DD",
+      "minLockInMonths": 3,
+      "penaltyPercent": 1,
+      "revisedRoiPercent": 5.5,
+      "autoDeductCharges": 100
+    },
+    {
+      "id": "pm-4",
+      "depositType": "MIS",
+      "minLockInMonths": 12,
+      "penaltyPercent": 2,
+      "revisedRoiPercent": 7,
+      "autoDeductCharges": 500
+    },
+    {
+      "id": "pm-3",
+      "depositType": "DRD",
+      "minLockInMonths": 3,
+      "penaltyPercent": 1,
+      "revisedRoiPercent": 5.5,
+      "autoDeductCharges": 100
+    }
+  ],
+  "maturityRequests": [
+    {
+      "id": "mat-1",
+      "requestNo": "MAT-2026-014",
+      "depositId": "dep-1",
+      "accountNo": "DEP003001",
+      "memberName": "Aarav Mehta",
+      "branchName": "Mumbai Corporate HQ",
+      "depositType": "FD",
+      "requestType": "Regular Maturity",
+      "requestDate": "2026-11-29",
+      "principalDeposited": 200000,
+      "interestPayable": 17000,
+      "penaltyDeducted": 0,
+      "netPayable": 217000,
+      "status": "Pending"
+    }
+  ],
+  "savingsAccounts": [
+    {
+      "id": "sb-1",
+      "accountNo": "SB005001",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "branchName": "Mumbai Corporate HQ",
+      "planName": "Privilege Institutional Savings",
+      "openDate": "2024-06-15",
+      "balance": 84500,
+      "interestRate": 5.75,
+      "status": "Active"
+    },
+    {
+      "id": "sb-2",
+      "accountNo": "SB005002",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "branchName": "Pune Deccan Branch",
+      "planName": "Regular Member Savings",
+      "openDate": "2024-11-10",
+      "balance": 36200,
+      "interestRate": 4.5,
+      "status": "Active"
+    },
+    {
+      "id": "sb-3",
+      "accountNo": "SB005003",
+      "memberId": "mem-4",
+      "memberCode": "MEM01004",
+      "memberName": "Sunita Rathore",
+      "branchName": "Jaipur MI Road",
+      "planName": "Regular Member Savings",
+      "openDate": "2025-08-15",
+      "balance": 52800,
+      "interestRate": 4.5,
+      "status": "Active"
+    }
+  ],
+  "savingsTransactions": [
+    {
+      "id": "sbt-1",
+      "date": "2026-11-20",
+      "accountId": "sb-1",
+      "accountNo": "SB005001",
+      "memberName": "Aarav Mehta",
+      "type": "Deposit",
+      "amount": 25000,
+      "balanceAfter": 84500,
+      "mode": "NEFT/IMPS",
+      "remarks": "Business surplus deposit"
+    },
+    {
+      "id": "sbt-2",
+      "date": "2026-11-24",
+      "accountId": "sb-2",
+      "accountNo": "SB005002",
+      "memberName": "Priya Kulkarni",
+      "type": "Withdrawal",
+      "amount": 4000,
+      "balanceAfter": 36200,
+      "mode": "Cash",
+      "remarks": "Branch counter withdrawal"
+    }
+  ],
+  "savingsTransfers": [
+    {
+      "id": "trf-1",
+      "requisitionNo": "TRF-2026-009",
+      "date": "2026-11-30",
+      "fromAccountNo": "SB005001",
+      "fromMemberName": "Aarav Mehta",
+      "toAccountNo": "SB005002",
+      "toMemberName": "Priya Kulkarni",
+      "amount": 5000,
+      "remarks": "Supplier trade settlement",
+      "status": "Pending"
+    }
+  ],
+  "voucherMasters": [
+    {
+      "id": "vm-1",
+      "voucherType": "Payment",
+      "prefix": "PMT",
+      "startingNo": 1001,
+      "autoNumbering": true,
+      "approvalRequired": true
+    },
+    {
+      "id": "vm-2",
+      "voucherType": "Receipt",
+      "prefix": "RCT",
+      "startingNo": 2001,
+      "autoNumbering": true,
+      "approvalRequired": false
+    },
+    {
+      "id": "vm-3",
+      "voucherType": "Journal",
+      "prefix": "JRN",
+      "startingNo": 3001,
+      "autoNumbering": true,
+      "approvalRequired": true
+    },
+    {
+      "id": "vm-4",
+      "voucherType": "Contra",
+      "prefix": "CNT",
+      "startingNo": 4001,
+      "autoNumbering": true,
+      "approvalRequired": false
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "vch-1",
+      "voucherNo": "RCT-2088",
+      "date": "2026-12-01",
+      "voucherType": "Receipt",
+      "branchName": "Mumbai Corporate HQ",
+      "debitLedger": "Cash in Hand - Mumbai",
+      "creditLedger": "Loan EMI Principal & Interest",
+      "amount": 14250,
+      "paymentMode": "Cash",
+      "narration": "EMI received from Aarav Mehta (LN004001)",
+      "status": "Approved"
+    },
+    {
+      "id": "vch-2",
+      "voucherNo": "PMT-1042",
+      "date": "2026-11-28",
+      "voucherType": "Payment",
+      "branchName": "Pune Deccan Branch",
+      "debitLedger": "Advisor Commission Payable",
+      "creditLedger": "HDFC Current Account",
+      "amount": 18500,
+      "paymentMode": "Bank",
+      "narration": "Monthly advisor payout batch Nov 2026",
+      "status": "Approved"
+    },
+    {
+      "id": "vch-3",
+      "voucherNo": "CNT-4019",
+      "date": "2026-11-29",
+      "voucherType": "Contra",
+      "branchName": "Ahmedabad CG Road",
+      "debitLedger": "ICICI Nodal Bank Account",
+      "creditLedger": "Cash in Hand - Ahmedabad",
+      "amount": 65000,
+      "paymentMode": "Bank",
+      "narration": "Daily branch cash deposit to bank",
+      "status": "Approved"
+    },
+    {
+      "id": "vch-4",
+      "voucherNo": "JRN-3015",
+      "date": "2026-11-30",
+      "voucherType": "Journal",
+      "branchName": "Mumbai Corporate HQ",
+      "debitLedger": "Interest on Deposits Expense",
+      "creditLedger": "FD Accrued Interest Payable",
+      "amount": 12400,
+      "paymentMode": "Adjustment",
+      "narration": "Monthly FD interest accrual entry",
+      "status": "Approved"
+    }
+  ],
+  "accountGroups": [
+    {
+      "id": "ag-1",
+      "groupCode": "AST-01",
+      "groupName": "Cash & Bank Balances",
+      "nature": "Assets",
+      "parentGroup": "Current Assets"
+    },
+    {
+      "id": "ag-2",
+      "groupCode": "AST-02",
+      "groupName": "Loan Portfolio Receivables",
+      "nature": "Assets",
+      "parentGroup": "Loans & Advances"
+    },
+    {
+      "id": "ag-3",
+      "groupCode": "LIA-01",
+      "groupName": "Member Deposits & Savings",
+      "nature": "Liabilities",
+      "parentGroup": "Current Liabilities"
+    },
+    {
+      "id": "ag-4",
+      "groupCode": "LIA-02",
+      "groupName": "Share Capital & Reserves",
+      "nature": "Liabilities",
+      "parentGroup": "Capital Account"
+    },
+    {
+      "id": "ag-5",
+      "groupCode": "INC-01",
+      "groupName": "Interest & Processing Income",
+      "nature": "Income",
+      "parentGroup": "Direct Income"
+    },
+    {
+      "id": "ag-6",
+      "groupCode": "EXP-01",
+      "groupName": "Deposit Interest & Commission",
+      "nature": "Expenses",
+      "parentGroup": "Direct Expenses"
+    }
+  ],
+  "ledgerMasters": [
+    {
+      "id": "lm-1",
+      "ledgerCode": "100101",
+      "ledgerName": "Cash in Hand - Head Office",
+      "groupName": "Cash & Bank Balances",
+      "nature": "Assets",
+      "openingBalance": 450000,
+      "currentBalance": 529250,
+      "balanceType": "Dr"
+    },
+    {
+      "id": "lm-2",
+      "ledgerCode": "100201",
+      "ledgerName": "HDFC Current Account",
+      "groupName": "Cash & Bank Balances",
+      "nature": "Assets",
+      "openingBalance": 3200000,
+      "currentBalance": 3485000,
+      "balanceType": "Dr"
+    },
+    {
+      "id": "lm-3",
+      "ledgerCode": "100202",
+      "ledgerName": "ICICI Nodal Bank Account",
+      "groupName": "Cash & Bank Balances",
+      "nature": "Assets",
+      "openingBalance": 1850000,
+      "currentBalance": 1915000,
+      "balanceType": "Dr"
+    },
+    {
+      "id": "lm-4",
+      "ledgerCode": "110101",
+      "ledgerName": "Retail & Gold Loan Principal",
+      "groupName": "Loan Portfolio Receivables",
+      "nature": "Assets",
+      "openingBalance": 4200000,
+      "currentBalance": 4560000,
+      "balanceType": "Dr"
+    },
+    {
+      "id": "lm-5",
+      "ledgerCode": "200101",
+      "ledgerName": "Member Fixed & RD Deposits",
+      "groupName": "Member Deposits & Savings",
+      "nature": "Liabilities",
+      "openingBalance": 3800000,
+      "currentBalance": 4120000,
+      "balanceType": "Cr"
+    },
+    {
+      "id": "lm-6",
+      "ledgerCode": "200201",
+      "ledgerName": "Member Savings Balances",
+      "groupName": "Member Deposits & Savings",
+      "nature": "Liabilities",
+      "openingBalance": 1450000,
+      "currentBalance": 1623500,
+      "balanceType": "Cr"
+    },
+    {
+      "id": "lm-7",
+      "ledgerCode": "220101",
+      "ledgerName": "Paid-Up Equity Share Capital",
+      "groupName": "Share Capital & Reserves",
+      "nature": "Liabilities",
+      "openingBalance": 4000000,
+      "currentBalance": 4000000,
+      "balanceType": "Cr"
+    },
+    {
+      "id": "lm-8",
+      "ledgerCode": "300101",
+      "ledgerName": "Loan Interest Earned",
+      "groupName": "Interest & Processing Income",
+      "nature": "Income",
+      "openingBalance": 0,
+      "currentBalance": 842500,
+      "balanceType": "Cr"
+    },
+    {
+      "id": "lm-9",
+      "ledgerCode": "300102",
+      "ledgerName": "Processing & Documentation Fees",
+      "groupName": "Interest & Processing Income",
+      "nature": "Income",
+      "openingBalance": 0,
+      "currentBalance": 118400,
+      "balanceType": "Cr"
+    },
+    {
+      "id": "lm-10",
+      "ledgerCode": "400101",
+      "ledgerName": "Interest on Deposits Expense",
+      "groupName": "Deposit Interest & Commission",
+      "nature": "Expenses",
+      "openingBalance": 0,
+      "currentBalance": 312000,
+      "balanceType": "Dr"
+    },
+    {
+      "id": "lm-11",
+      "ledgerCode": "400102",
+      "ledgerName": "Collector Commission Expense",
+      "groupName": "Deposit Interest & Commission",
+      "nature": "Expenses",
+      "openingBalance": 0,
+      "currentBalance": 146500,
+      "balanceType": "Dr"
+    }
+  ],
+  "cheques": [
+    {
+      "id": "chq-1",
+      "chequeNo": "884102",
+      "chequeDate": "2026-11-28",
+      "bankName": "HDFC Bank Ltd.",
+      "partyName": "Aarav Mehta",
+      "voucherNo": "RCT-2085",
+      "type": "Received",
+      "amount": 25000,
+      "status": "Pending"
+    },
+    {
+      "id": "chq-2",
+      "chequeNo": "449201",
+      "chequeDate": "2026-11-26",
+      "bankName": "ICICI Bank Ltd.",
+      "partyName": "Shree Ganesh Auto Wheels",
+      "voucherNo": "PMT-1039",
+      "type": "Issued",
+      "amount": 75000,
+      "status": "Cleared",
+      "clearedDate": "2026-11-28"
+    }
+  ],
+  "appUsers": [
+    {
+      "id": "au-1",
+      "username": "col.meera",
+      "fullName": "Meera Joshi",
+      "role": "Collector",
+      "linkedCode": "COL0201",
+      "mobile": "9820445100",
+      "branchName": "Mumbai Corporate HQ",
+      "deviceStatus": "Active",
+      "lastSync": "2026-12-01 09:45"
+    },
+    {
+      "id": "au-2",
+      "username": "col.rohan",
+      "fullName": "Rohan Pawar",
+      "role": "Collector",
+      "linkedCode": "COL0202",
+      "mobile": "9823119822",
+      "branchName": "Pune Deccan Branch",
+      "deviceStatus": "Active",
+      "lastSync": "2026-12-01 09:12"
+    },
+    {
+      "id": "au-3",
+      "username": "mem.aarav",
+      "fullName": "Aarav Mehta",
+      "role": "Member",
+      "linkedCode": "MEM01001",
+      "mobile": "9819223410",
+      "branchName": "Mumbai Corporate HQ",
+      "deviceStatus": "Active",
+      "lastSync": "2026-11-30 18:20"
+    }
+  ],
+  "mobileApprovals": [
+    {
+      "id": "ma-1",
+      "requestCode": "MOB-MEM-401",
+      "category": "Member Joining",
+      "submittedBy": "Meera Joshi",
+      "collectorCode": "COL0201",
+      "branchName": "Mumbai Corporate HQ",
+      "memberName": "Rakesh Tiwari",
+      "amount": 1500,
+      "submittedAt": "2026-12-01 09:15",
+      "details": "New Member Onboarding + 10 Shares + KYC",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-2",
+      "requestCode": "MOB-COL-109",
+      "category": "Collector Joining",
+      "submittedBy": "Rohan Pawar",
+      "collectorCode": "COL0202",
+      "branchName": "Pune Deccan Branch",
+      "memberName": "Pallavi Shinde",
+      "amount": 0,
+      "submittedAt": "2026-12-01 08:50",
+      "details": "New Field Advisor under COL0202",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-3",
+      "requestCode": "MOB-DEP-214",
+      "category": "Deposit",
+      "submittedBy": "Nikhil Shah",
+      "collectorCode": "COL0203",
+      "branchName": "Ahmedabad CG Road",
+      "memberName": "Harshad Parmar",
+      "amount": 5000,
+      "submittedAt": "2026-12-01 09:30",
+      "details": "New RD Account (Sanchay 24M)",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-4",
+      "requestCode": "MOB-REN-318",
+      "category": "Renewal",
+      "submittedBy": "Rohan Pawar",
+      "collectorCode": "COL0202",
+      "branchName": "Pune Deccan Branch",
+      "memberName": "Priya Kulkarni",
+      "amount": 5000,
+      "submittedAt": "2026-12-01 10:02",
+      "details": "RD Installment #23 Renewal for DEP003002",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-5",
+      "requestCode": "MOB-EMI-882",
+      "category": "Loan EMI Collection",
+      "submittedBy": "Meera Joshi",
+      "collectorCode": "COL0201",
+      "branchName": "Mumbai Corporate HQ",
+      "memberName": "Aarav Mehta",
+      "amount": 12062,
+      "submittedAt": "2026-12-01 10:15",
+      "details": "EMI #9 Collection for LN004001",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-6",
+      "requestCode": "MOB-NEMI-112",
+      "category": "Loan Non-EMI Collection",
+      "submittedBy": "Deepak Sharma",
+      "collectorCode": "COL0204",
+      "branchName": "Jaipur MI Road",
+      "memberName": "Sunita Rathore",
+      "amount": 2500,
+      "submittedAt": "2026-12-01 09:40",
+      "details": "Processing & Documentation Fee",
+      "status": "Pending"
+    },
+    {
+      "id": "ma-7",
+      "requestCode": "MOB-SB-504",
+      "category": "Savings Account",
+      "submittedBy": "Meera Joshi",
+      "collectorCode": "COL0201",
+      "branchName": "Mumbai Corporate HQ",
+      "memberName": "Aarav Mehta",
+      "amount": 10000,
+      "submittedAt": "2026-12-01 10:08",
+      "details": "Cash deposit into SB005001 via Mobile App",
+      "status": "Pending"
+    }
+  ],
+  "shares": [
+    {
+      "id": "shr-1",
+      "folioNo": "FOL-001",
+      "certificateNo": "SC-2024-0001",
+      "memberId": "mem-1",
+      "memberCode": "MEM01001",
+      "memberName": "Aarav Mehta",
+      "allotmentDate": "2024-06-12",
+      "numShares": 25,
+      "faceValuePerShare": 100,
+      "totalValue": 2500,
+      "distinctiveFrom": 10001,
+      "distinctiveTo": 10025,
+      "status": "Active"
+    },
+    {
+      "id": "shr-2",
+      "folioNo": "FOL-002",
+      "certificateNo": "SC-2024-0002",
+      "memberId": "mem-2",
+      "memberCode": "MEM01002",
+      "memberName": "Priya Kulkarni",
+      "allotmentDate": "2024-11-04",
+      "numShares": 15,
+      "faceValuePerShare": 100,
+      "totalValue": 1500,
+      "distinctiveFrom": 10026,
+      "distinctiveTo": 10040,
+      "status": "Active"
+    },
+    {
+      "id": "shr-3",
+      "folioNo": "FOL-003",
+      "certificateNo": "SC-2025-0003",
+      "memberId": "mem-3",
+      "memberCode": "MEM01003",
+      "memberName": "Harshad Parmar",
+      "allotmentDate": "2025-02-19",
+      "numShares": 20,
+      "faceValuePerShare": 100,
+      "totalValue": 2000,
+      "distinctiveFrom": 10041,
+      "distinctiveTo": 10060,
+      "status": "Active"
+    },
+    {
+      "id": "shr-4",
+      "folioNo": "FOL-004",
+      "certificateNo": "SC-2025-0004",
+      "memberId": "mem-4",
+      "memberCode": "MEM01004",
+      "memberName": "Sunita Rathore",
+      "allotmentDate": "2025-08-11",
+      "numShares": 10,
+      "faceValuePerShare": 100,
+      "totalValue": 1000,
+      "distinctiveFrom": 10061,
+      "distinctiveTo": 10070,
+      "status": "Active"
+    }
+  ],
+  "nextDistinctiveNo": 10071
+}

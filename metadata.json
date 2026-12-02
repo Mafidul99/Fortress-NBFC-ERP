@@ -1,0 +1,6 @@
+{
+  "name": "Fortress NBFC ERP",
+  "description": "Enterprise NBFC Financial ERP covering Masters, Members, Collectors, Loans, Deposits, Maturity, Savings, Accounts, Vouchers, Reports, Mobile Approvals, and Share Capital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
